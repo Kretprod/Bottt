@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "maZ+1gXMedk=",
+  "success": true,
+  "projectFilePath": "D:\\Geams\\Рабочий стол\\.NET\\MyTelegramBot\\MyTelegramBot.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kret\\.nuget\\packages\\erroror\\2.0.1\\erroror.2.0.1.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\messagepipe\\1.8.1\\messagepipe.1.8.1.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.0\\microsoft.extensions.caching.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.caching.hybrid\\9.0.0-preview.9.24556.5\\microsoft.extensions.caching.hybrid.9.0.0-preview.9.24556.5.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.caching.memory\\9.0.0\\microsoft.extensions.caching.memory.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.configuration.binder\\8.0.0\\microsoft.extensions.configuration.binder.8.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.0\\microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.options\\9.0.0\\microsoft.extensions.options.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\8.0.0\\microsoft.extensions.options.configurationextensions.8.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.0\\microsoft.extensions.primitives.9.0.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\minimaltelegrambot\\0.0.40\\minimaltelegrambot.0.0.40.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\minimaltelegrambot.localization\\0.0.40\\minimaltelegrambot.localization.0.0.40.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\minimaltelegrambot.localization.abstractions\\0.0.40\\minimaltelegrambot.localization.abstractions.0.0.40.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\minimaltelegrambot.statemachine\\0.0.40\\minimaltelegrambot.statemachine.0.0.40.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\minimaltelegrambot.statemachine.abstractions\\0.0.40\\minimaltelegrambot.statemachine.abstractions.0.0.40.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\telegram.bot\\22.3.0\\telegram.bot.22.3.0.nupkg.sha512",
+    "C:\\Users\\kret\\.nuget\\packages\\yamldotnet\\16.3.0\\yamldotnet.16.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,338 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MyTelegramBot/1.0.0": {
+        "dependencies": {
+          "ErrorOr": "2.0.1",
+          "MessagePipe": "1.8.1",
+          "MinimalTelegramBot": "0.0.40",
+          "MinimalTelegramBot.Localization": "0.0.40",
+          "MinimalTelegramBot.StateMachine": "0.0.40"
+        },
+        "runtime": {
+          "MyTelegramBot.dll": {}
+        }
+      },
+      "ErrorOr/2.0.1": {
+        "runtime": {
+          "lib/net6.0/ErrorOr.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0"
+          }
+        }
+      },
+      "MessagePipe/1.8.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/MessagePipe.dll": {
+            "assemblyVersion": "1.8.1.0",
+            "fileVersion": "1.8.1.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.Caching.Abstractions/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.Caching.Hybrid/9.0.0-preview.9.24556.5": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Caching.Memory": "9.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Options": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.Extensions.Caching.Hybrid.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.55605"
+          }
+        }
+      },
+      "Microsoft.Extensions.Caching.Memory/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Options": "9.0.0",
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "8.0.0"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.0": {},
+      "Microsoft.Extensions.Logging.Abstractions/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.Options/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "8.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "8.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Options": "9.0.0",
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        }
+      },
+      "Microsoft.Extensions.Primitives/9.0.0": {},
+      "MinimalTelegramBot/0.0.40": {
+        "dependencies": {
+          "MinimalTelegramBot.Localization.Abstractions": "0.0.40",
+          "Telegram.Bot": "22.3.0"
+        },
+        "runtime": {
+          "lib/net8.0/MinimalTelegramBot.dll": {
+            "assemblyVersion": "0.0.40.0",
+            "fileVersion": "0.0.40.0"
+          }
+        }
+      },
+      "MinimalTelegramBot.Localization/0.0.40": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "9.0.0",
+          "MinimalTelegramBot": "0.0.40",
+          "MinimalTelegramBot.Localization.Abstractions": "0.0.40",
+          "YamlDotNet": "16.3.0"
+        },
+        "runtime": {
+          "lib/net8.0/MinimalTelegramBot.Localization.dll": {
+            "assemblyVersion": "0.0.40.0",
+            "fileVersion": "0.0.40.0"
+          }
+        }
+      },
+      "MinimalTelegramBot.Localization.Abstractions/0.0.40": {
+        "runtime": {
+          "lib/net8.0/MinimalTelegramBot.Localization.Abstractions.dll": {
+            "assemblyVersion": "0.0.40.0",
+            "fileVersion": "0.0.40.0"
+          }
+        }
+      },
+      "MinimalTelegramBot.StateMachine/0.0.40": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Hybrid": "9.0.0-preview.9.24556.5",
+          "Microsoft.Extensions.DependencyInjection": "9.0.0",
+          "MinimalTelegramBot": "0.0.40",
+          "MinimalTelegramBot.StateMachine.Abstractions": "0.0.40"
+        },
+        "runtime": {
+          "lib/net8.0/MinimalTelegramBot.StateMachine.dll": {
+            "assemblyVersion": "0.0.40.0",
+            "fileVersion": "0.0.40.0"
+          }
+        }
+      },
+      "MinimalTelegramBot.StateMachine.Abstractions/0.0.40": {
+        "runtime": {
+          "lib/net8.0/MinimalTelegramBot.StateMachine.Abstractions.dll": {
+            "assemblyVersion": "0.0.40.0",
+            "fileVersion": "0.0.40.0"
+          }
+        }
+      },
+      "System.Text.Json/8.0.5": {},
+      "Telegram.Bot/22.3.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "8.0.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net6.0/Telegram.Bot.dll": {
+            "assemblyVersion": "22.3.0.0",
+            "fileVersion": "22.3.0.0"
+          }
+        }
+      },
+      "YamlDotNet/16.3.0": {
+        "runtime": {
+          "lib/net8.0/YamlDotNet.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.3.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyTelegramBot/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ErrorOr/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aje9lUVEAsusPFmaRcVM5EUqWBofd7hYtb9N8+ycgPYrtOzyFajMpzRgIO4uuiCllNLBc3x48+cpA+4v4koUDQ==",
+      "path": "erroror/2.0.1",
+      "hashPath": "erroror.2.0.1.nupkg.sha512"
+    },
+    "MessagePipe/1.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-64I7OIgKt+ITfD7XAyEiSQcN2izS6kFiipS/risls9NHNaOmonkumt7I2xmLawfFMqBPVSoa171EoDEaJVyJQg==",
+      "path": "messagepipe/1.8.1",
+      "hashPath": "messagepipe.1.8.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Abstractions/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FPWZAa9c0H4dvOj351iR1jkUIs4u9ykL4Bm592yhjDyO5lCoWd+TMAHx2EMbarzUvCvgjWjJIoC6//Q9kH6YhA==",
+      "path": "microsoft.extensions.caching.abstractions/9.0.0",
+      "hashPath": "microsoft.extensions.caching.abstractions.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Hybrid/9.0.0-preview.9.24556.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ktYy1ZK6V1mqdHQdZIVjHiWZG/pPZmjDa9SWmlMh9uUUPgOeFT+Uzfh6UUu6Fty4N7jsNKK81WL2dDkXr0nfZw==",
+      "path": "microsoft.extensions.caching.hybrid/9.0.0-preview.9.24556.5",
+      "hashPath": "microsoft.extensions.caching.hybrid.9.0.0-preview.9.24556.5.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Memory/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zbnPX/JQ0pETRSUG9fNPBvpIq42Aufvs15gGYyNIMhCun9yhmWihz0WgsI7bSDPjxWTKBf8oX/zv6v2uZ3W9OQ==",
+      "path": "microsoft.extensions.caching.memory/9.0.0",
+      "hashPath": "microsoft.extensions.caching.memory.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3lE/iLSutpgX1CC0NOW70FJoGARRHbyKmG7dc0klnUZ9Dd9hS6N/POPWhKhMLCEuNN5nXEY5agmlFtH562vqhQ==",
+      "path": "microsoft.extensions.configuration.abstractions/8.0.0",
+      "hashPath": "microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mBMoXLsr5s1y2zOHWmKsE9veDcx8h1x/c3rz4baEdQKTeDcmQAPNbB54Pi/lhFO3K431eEq6PFbMgLaa6PHFfA==",
+      "path": "microsoft.extensions.configuration.binder/8.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.8.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MCPrg7v3QgNMr0vX4vzRXvkNGgLg8vKWX0nKCWUxu2uPyMsaRgiRc1tHBnbTcfJMhMKj2slE/j2M9oGkd25DNw==",
+      "path": "microsoft.extensions.dependencyinjection/9.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+6f2qv2a3dLwd5w6JanPIPs47CxRbnk+ZocMJUhv9NxP88VlOcJYZs9jY+MYSjxvady08bUZn6qgiNh7DadGgg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g0UfujELzlLbHoVG8kPKVBaW470Ewi+jnptGS9KUi6jcb+k2StujtK3m26DFSGGwQ/+bVgZfsWqNzlP6YOejvw==",
+      "path": "microsoft.extensions.logging.abstractions/9.0.0",
+      "hashPath": "microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-y2146b3jrPI3Q0lokKXdKLpmXqakYbDIPDV6r3M8SqvSf45WwOTzkyfDpxnZXJsJQEpAsAqjUq5Pu8RCJMjubg==",
+      "path": "microsoft.extensions.options/9.0.0",
+      "hashPath": "microsoft.extensions.options.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0f4DMRqEd50zQh+UyJc+/HiBsZ3vhAQALgdkcQEalSH1L2isdC7Yj54M3cyo5e+BeO5fcBQ7Dxly8XiBBcvRgw==",
+      "path": "microsoft.extensions.options.configurationextensions/8.0.0",
+      "hashPath": "microsoft.extensions.options.configurationextensions.8.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-N3qEBzmLMYiASUlKxxFIISP4AiwuPTHF5uCh+2CWSwwzAJiIYx0kBJsS30cp1nvhSySFAVi30jecD307jV+8Kg==",
+      "path": "microsoft.extensions.primitives/9.0.0",
+      "hashPath": "microsoft.extensions.primitives.9.0.0.nupkg.sha512"
+    },
+    "MinimalTelegramBot/0.0.40": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a09xJpkEwRR3fCf05BVN6cC5sFXjGgzPD6+mr7IWUhTJqDfPODttcWs1xCSoCtD1ysSlB2r1dkY9Ap+S23dsLg==",
+      "path": "minimaltelegrambot/0.0.40",
+      "hashPath": "minimaltelegrambot.0.0.40.nupkg.sha512"
+    },
+    "MinimalTelegramBot.Localization/0.0.40": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FGR/KWeZijQ6qQE/tU4DCtoFkac4t0cWWJfzAIlF06jU9XImRhwD+wySOCiYlkiHkR+0eRT/kQRb1DXUEFUl2A==",
+      "path": "minimaltelegrambot.localization/0.0.40",
+      "hashPath": "minimaltelegrambot.localization.0.0.40.nupkg.sha512"
+    },
+    "MinimalTelegramBot.Localization.Abstractions/0.0.40": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IJSyEUhf0VXOT+aLVoFRRIyzxG0AjHfPFobMSaCWHjF08MGN7akIoiZF+QUQs9lWCD6wBi1zZiFqoMYezjJ2CQ==",
+      "path": "minimaltelegrambot.localization.abstractions/0.0.40",
+      "hashPath": "minimaltelegrambot.localization.abstractions.0.0.40.nupkg.sha512"
+    },
+    "MinimalTelegramBot.StateMachine/0.0.40": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5fTvbNc5fJgppMHPdrulrhI7NDRFL1CCRCaABSuYa7JZCUq0vyCIFjeOTWDVTdfEzPAH/YnOnBa1oY5DrCRbsA==",
+      "path": "minimaltelegrambot.statemachine/0.0.40",
+      "hashPath": "minimaltelegrambot.statemachine.0.0.40.nupkg.sha512"
+    },
+    "MinimalTelegramBot.StateMachine.Abstractions/0.0.40": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oxzXWyeUadGranXGIwe3DiN1RVWUgfEnmW06rNog7vukvlzCIAbqqxH5kDwMUIpYXM3GoBOJZGbY7WN6dqIy5g==",
+      "path": "minimaltelegrambot.statemachine.abstractions/0.0.40",
+      "hashPath": "minimaltelegrambot.statemachine.abstractions.0.0.40.nupkg.sha512"
+    },
+    "System.Text.Json/8.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0f1B50Ss7rqxXiaBJyzUu9bWFOO2/zSlifZ/UNMdiIpDYe4cY4LQQicP4nirK1OS31I43rn062UIJ1Q9bpmHpg==",
+      "path": "system.text.json/8.0.5",
+      "hashPath": "system.text.json.8.0.5.nupkg.sha512"
+    },
+    "Telegram.Bot/22.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5qIvT5/YIxkKK6mJq4Vz0w106HqjXPc8qzMxcQgkGNQrwgRK1hbbe7yp4veYLEVjzGfWyrHsAezWFdlNUbUAow==",
+      "path": "telegram.bot/22.3.0",
+      "hashPath": "telegram.bot.22.3.0.nupkg.sha512"
+    },
+    "YamlDotNet/16.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SgMOdxbz8X65z8hraIs6hOEdnkH6hESTAIUa7viEngHOYaH+6q5XJmwr1+yb9vJpNQ19hCQY69xbFsLtXpobQA==",
+      "path": "yamldotnet/16.3.0",
+      "hashPath": "yamldotnet.16.3.0.nupkg.sha512"
+    }
+  }
+}
